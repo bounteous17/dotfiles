@@ -1,0 +1,3 @@
+sys-kernel/gentoo-kernel-bin ~amd64
+x11-drivers/nvidia-drivers ~amd64
+virtual/dist-kernel ~amd64

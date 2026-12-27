@@ -1,0 +1,3 @@
+kde-plasma/plasma-meta -X
+kde-plasma/plasma-login-sessions wayland -X
+gui-apps/sddm-gentoo-config kwin

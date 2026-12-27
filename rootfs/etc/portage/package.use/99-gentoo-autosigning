@@ -1,0 +1,4 @@
+sys-kernel/installkernel systemd dracut grub -uki -ukify -efistub -ugrd
+sys-kernel/gentoo-kernel-bin -generic-uki
+x11-drivers/nvidia-drivers modules modules-sign dist-kernel
+sys-apps/kmod pkcs7

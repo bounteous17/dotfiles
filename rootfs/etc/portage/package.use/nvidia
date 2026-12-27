@@ -1,0 +1,2 @@
+x11-drivers/nvidia-drivers dist-kernel modules kernel-open modules-sign wayland
+<x11-drivers/nvidia-drivers-595 kernel-open
