@@ -1,0 +1,7 @@
+{{- if eq .role "work" }}
+{{ includeTemplate "work/zshrc" . }}
+{{- else if eq .role "personal" }}
+{{ includeTemplate "personal/zshrc" . }}
+{{- else }}
+{{ fail (printf "invalid role %q; set role = \"work\" or \"personal\" in ~/.config/chezmoi/chezmoi.toml" .role) }}
+{{- end }}

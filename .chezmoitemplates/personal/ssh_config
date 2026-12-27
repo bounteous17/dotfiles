@@ -1,0 +1,7 @@
+Host github.com
+  User git
+  IdentityFile ~/.ssh/malloc_alex
+
+Host 192.168.*.*
+  User bounteous
+  IdentityFile ~/.ssh/malloc_alex

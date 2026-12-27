@@ -1,12 +1,7 @@
-Host github.com
-  HostName github.com
-  User git
-  AddKeysToAgent yes
-  UseKeychain yes
-  IdentityFile ~/.ssh/bounteous17_git
-
-Host 192.168.*.*
-  User bounteous
-  AddKeysToAgent yes
-  UseKeychain yes
-  IdentityFile ~/.ssh/alexserra258+dev
+{{- if eq .role "work" }}
+{{ includeTemplate "work/ssh_config" . }}
+{{- else if eq .role "personal" }}
+{{ includeTemplate "personal/ssh_config" . }}
+{{- else }}
+{{ fail (printf "invalid role %q; set role = \"work\" or \"personal\" in ~/.config/chezmoi/chezmoi.toml" .role) }}
+{{- end }}
